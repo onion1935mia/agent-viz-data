@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-11-29T21:16:04Z",
+ "generated_at": "2026-11-29T21:26:04Z",
  "date": "2026-11-30",
  "events": [
   {
@@ -58,6 +58,34 @@
    "end": "2026-11-29T21:11:19Z",
    "result": "ok",
    "act": "mcp"
+  },
+  {
+   "id": "tb4e0d7b6304",
+   "room": "mia-aide",
+   "agent": "schedule-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-11-29T21:26:01Z",
+   "end": null,
+   "result": "running"
+  },
+  {
+   "id": "t540c8b29c11",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-11-29T21:26:02Z",
+   "end": "2026-11-29T21:26:10Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "schedule-agent"
   }
  ]
 }
