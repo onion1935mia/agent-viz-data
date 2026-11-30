@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-11-30T21:51:04Z",
+ "generated_at": "2026-11-30T21:56:04Z",
  "date": "2026-12-01",
  "events": [
   {
@@ -195,9 +195,93 @@
    "parent_instance": null,
    "kind": "act",
    "start": "2026-11-30T21:51:03Z",
-   "end": "2026-11-30T21:51:10Z",
+   "end": "2026-11-30T21:52:56Z",
    "result": "ok",
    "act": "desk"
+  },
+  {
+   "id": "t2f290ba2a3c",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-11-30T21:53:44Z",
+   "end": "2026-11-30T21:53:48Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "t928a3784e3d",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-11-30T21:53:50Z",
+   "end": "2026-11-30T21:53:52Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t442f3e3ab04",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-11-30T21:53:52Z",
+   "end": "2026-11-30T21:53:56Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "t5fdfbc5e2ec",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-11-30T21:54:00Z",
+   "end": "2026-11-30T21:54:14Z",
+   "result": "ok",
+   "act": "record"
+  },
+  {
+   "id": "t8204177e923",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-11-30T21:54:16Z",
+   "end": "2026-11-30T21:54:50Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "tb1be1d8bb55",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-11-30T21:55:24Z",
+   "end": "2026-11-30T21:56:05Z",
+   "result": "ok",
+   "act": "record"
   }
  ]
 }
