@@ -1,24 +1,8 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-01T00:31:04Z",
+ "generated_at": "2026-12-01T03:51:05Z",
  "date": "2026-11-01",
  "events": [
-  {
-   "id": "t4f2f6da6d0c",
-   "room": "mia-aide",
-   "agent": "running-coach",
-   "instance": 1,
-   "depth": 0,
-   "parent": null,
-   "parent_instance": null,
-   "kind": "act",
-   "start": "2026-11-01T03:50:47Z",
-   "end": "2026-11-01T03:51:57Z",
-   "result": "ok",
-   "act": "chat",
-   "channel": "chat",
-   "outcome": "answer"
-  },
   {
    "id": "tab134154763",
    "room": "mia-aide",
