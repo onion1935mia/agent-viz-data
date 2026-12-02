@@ -1,21 +1,8 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-02T00:56:05Z",
+ "generated_at": "2026-12-02T01:01:05Z",
  "date": "2026-11-02",
  "events": [
-  {
-   "id": "s41370152429",
-   "room": "sapling",
-   "agent": "gen-items",
-   "instance": 1,
-   "depth": 0,
-   "parent": null,
-   "parent_instance": null,
-   "kind": "work",
-   "start": "2026-11-02T01:00:22Z",
-   "end": "2026-11-02T01:00:31Z",
-   "result": "ok"
-  },
   {
    "id": "s41370315758",
    "room": "sapling",
