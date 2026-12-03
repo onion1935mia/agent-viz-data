@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-03T11:51:05Z",
+ "generated_at": "2026-12-03T13:01:05Z",
  "date": "2026-12-03",
  "events": [
   {
@@ -232,8 +232,8 @@
    "parent_instance": null,
    "kind": "wait_human",
    "start": "2026-12-03T11:10:53Z",
-   "end": null,
-   "result": "running"
+   "end": "2026-12-03T13:00:02Z",
+   "result": "ok"
   },
   {
    "id": "t70b4bd3a0e2",
@@ -304,6 +304,49 @@
    "end": "2026-12-03T11:45:59Z",
    "result": "ok",
    "act": "mcp"
+  },
+  {
+   "id": "t0067b614fb0",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-03T12:59:22Z",
+   "end": "2026-12-03T12:59:43Z",
+   "result": "ok",
+   "act": "chat",
+   "channel": "chat",
+   "outcome": "answer"
+  },
+  {
+   "id": "t836f9503ada",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-03T12:59:43Z",
+   "end": "2026-12-03T13:00:25Z",
+   "result": "ok",
+   "act": "report"
+  },
+  {
+   "id": "tde49fe64ad8",
+   "room": "sapling",
+   "agent": "ci-check",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-03T13:00:02Z",
+   "end": null,
+   "result": "running"
   }
  ]
 }
