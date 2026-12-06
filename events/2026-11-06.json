@@ -1,34 +1,8 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-06T01:46:05Z",
+ "generated_at": "2026-12-06T01:51:05Z",
  "date": "2026-11-06",
  "events": [
-  {
-   "id": "s42146117834",
-   "room": "sapling",
-   "agent": "gen-items",
-   "instance": 1,
-   "depth": 0,
-   "parent": null,
-   "parent_instance": null,
-   "kind": "work",
-   "start": "2026-11-06T01:47:13Z",
-   "end": "2026-11-06T01:47:21Z",
-   "result": "ok"
-  },
-  {
-   "id": "s42146335488",
-   "room": "sapling",
-   "agent": "ci-check",
-   "instance": 1,
-   "depth": 0,
-   "parent": null,
-   "parent_instance": null,
-   "kind": "work",
-   "start": "2026-11-06T01:49:14Z",
-   "end": "2026-11-06T01:51:18Z",
-   "result": "ok"
-  },
   {
    "id": "t0e6fa629558",
    "room": "mia-aide",
