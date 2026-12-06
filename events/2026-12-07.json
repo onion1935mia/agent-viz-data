@@ -1,0 +1,35 @@
+{
+ "schema_version": "0.3",
+ "generated_at": "2026-12-06T21:11:04Z",
+ "date": "2026-12-07",
+ "events": [
+  {
+   "id": "tf13402696d4",
+   "room": "mia-aide",
+   "agent": "work-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-06T21:11:04Z",
+   "end": null,
+   "result": "running"
+  },
+  {
+   "id": "t6b4915a5156",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-06T21:11:05Z",
+   "end": "2026-12-06T21:11:13Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "work-agent"
+  }
+ ]
+}
