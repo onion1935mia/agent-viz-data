@@ -1,21 +1,8 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-08T07:46:04Z",
+ "generated_at": "2026-12-08T09:51:04Z",
  "date": "2026-11-08",
  "events": [
-  {
-   "id": "t20225b9a4f3",
-   "room": "sapling",
-   "agent": "extra",
-   "instance": 1,
-   "depth": 1,
-   "parent": "main",
-   "parent_instance": 1,
-   "kind": "work",
-   "start": "2026-11-08T09:48:06Z",
-   "end": "2026-11-08T09:53:15Z",
-   "result": "ok"
-  },
   {
    "id": "t8f490621676",
    "room": "mia-aide",
