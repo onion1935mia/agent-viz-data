@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-09T12:26:05Z",
+ "generated_at": "2026-12-09T12:31:05Z",
  "date": "2026-12-09",
  "events": [
   {
@@ -291,7 +291,7 @@
    "parent_instance": null,
    "kind": "act",
    "start": "2026-12-09T12:23:09Z",
-   "end": "2026-12-09T12:26:05Z",
+   "end": "2026-12-09T12:27:54Z",
    "result": "ok",
    "act": "report"
   },
@@ -391,7 +391,37 @@
    "parent_instance": null,
    "kind": "act",
    "start": "2026-12-09T12:25:25Z",
-   "end": "2026-12-09T12:25:38Z",
+   "end": "2026-12-09T12:26:39Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t2fd6dec7622",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-09T12:26:11Z",
+   "end": "2026-12-09T12:26:44Z",
+   "result": "ok",
+   "act": "chat",
+   "channel": "chat",
+   "outcome": "answer"
+  },
+  {
+   "id": "tb522ee62b77",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-09T12:27:23Z",
+   "end": "2026-12-09T12:27:47Z",
    "result": "ok",
    "act": "desk"
   }
