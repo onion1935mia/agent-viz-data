@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-11T11:11:04Z",
+ "generated_at": "2026-12-11T11:16:04Z",
  "date": "2026-12-11",
  "events": [
   {
@@ -350,6 +350,19 @@
    "result": "ok"
   },
   {
+   "id": "s48770599564",
+   "room": "sapling",
+   "agent": "ci-check",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "work",
+   "start": "2026-12-11T11:10:33Z",
+   "end": "2026-12-11T11:13:02Z",
+   "result": "ok"
+  },
+  {
    "id": "t57ad3aae82f",
    "room": "mia-aide",
    "agent": "running-coach",
@@ -359,8 +372,8 @@
    "parent_instance": 1,
    "kind": "work",
    "start": "2026-12-11T11:10:36Z",
-   "end": null,
-   "result": "running"
+   "end": "2026-12-11T11:11:01Z",
+   "result": "ok"
   },
   {
    "id": "tee6d8768d42",
