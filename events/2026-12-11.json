@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-11T11:41:04Z",
+ "generated_at": "2026-12-11T11:46:04Z",
  "date": "2026-12-11",
  "events": [
   {
@@ -736,8 +736,8 @@
    "parent_instance": 1,
    "kind": "work",
    "start": "2026-12-11T11:40:33Z",
-   "end": null,
-   "result": "running"
+   "end": "2026-12-11T11:43:58Z",
+   "result": "ok"
   },
   {
    "id": "tcf4bd75f030",
@@ -778,7 +778,77 @@
    "parent_instance": 1,
    "kind": "act",
    "start": "2026-12-11T11:40:47Z",
-   "end": "2026-12-11T11:41:09Z",
+   "end": "2026-12-11T11:41:19Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "t1342d288be8",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-11T11:41:19Z",
+   "end": "2026-12-11T11:41:31Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "tb7c5fc19782",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-11T11:41:38Z",
+   "end": "2026-12-11T11:43:09Z",
+   "result": "ok",
+   "act": "search"
+  },
+  {
+   "id": "t537359e55d8",
+   "room": "mia-aide",
+   "agent": "schedule-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-11T11:45:41Z",
+   "end": null,
+   "result": "running"
+  },
+  {
+   "id": "tc713d8410fa",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-11T11:45:42Z",
+   "end": "2026-12-11T11:45:50Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "schedule-agent"
+  },
+  {
+   "id": "t328118328e1",
+   "room": "mia-aide",
+   "agent": "schedule-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-11T11:45:47Z",
+   "end": "2026-12-11T11:45:51Z",
    "result": "ok",
    "act": "mcp"
   }
