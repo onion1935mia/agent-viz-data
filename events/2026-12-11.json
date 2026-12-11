@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-11T11:16:04Z",
+ "generated_at": "2026-12-11T11:21:04Z",
  "date": "2026-12-11",
  "events": [
   {
@@ -415,6 +415,90 @@
    "kind": "act",
    "start": "2026-12-11T11:10:47Z",
    "end": "2026-12-11T11:10:56Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "t8c48acaa19e",
+   "room": "mia-aide",
+   "agent": "extra",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-11T11:20:31Z",
+   "end": null,
+   "result": "running"
+  },
+  {
+   "id": "t2edcf24385d",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-11T11:20:32Z",
+   "end": "2026-12-11T11:20:40Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "extra"
+  },
+  {
+   "id": "te8839a1b49e",
+   "room": "mia-aide",
+   "agent": "extra",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-11T11:20:36Z",
+   "end": "2026-12-11T11:20:44Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t1dc791b4273",
+   "room": "mia-aide",
+   "agent": "extra",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-11T11:20:44Z",
+   "end": "2026-12-11T11:20:44Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "t4774236ad55",
+   "room": "mia-aide",
+   "agent": "extra",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-11T11:20:44Z",
+   "end": "2026-12-11T11:20:48Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "tc301b654cd7",
+   "room": "mia-aide",
+   "agent": "extra",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-11T11:20:56Z",
+   "end": "2026-12-11T11:21:00Z",
    "result": "ok",
    "act": "mcp"
   }
