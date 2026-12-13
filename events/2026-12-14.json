@@ -1,0 +1,35 @@
+{
+ "schema_version": "0.3",
+ "generated_at": "2026-12-13T20:01:05Z",
+ "date": "2026-12-14",
+ "events": [
+  {
+   "id": "tcb01ec03629",
+   "room": "mia-aide",
+   "agent": "reed",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-13T20:00:12Z",
+   "end": "2026-12-13T20:00:32Z",
+   "result": "ok",
+   "act": "record"
+  },
+  {
+   "id": "t72802d5f97a",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-13T20:00:13Z",
+   "end": "2026-12-13T20:00:17Z",
+   "result": "ok",
+   "act": "report"
+  }
+ ]
+}
