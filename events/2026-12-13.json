@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-13T09:21:05Z",
+ "generated_at": "2026-12-13T11:21:05Z",
  "date": "2026-12-13",
  "events": [
   {
@@ -41,6 +41,62 @@
    "start": "2026-12-13T09:17:47Z",
    "end": "2026-12-13T09:20:08Z",
    "result": "ok"
+  },
+  {
+   "id": "t35af46f9dbb",
+   "room": "mia-aide",
+   "agent": "extra",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-13T11:20:37Z",
+   "end": null,
+   "result": "running"
+  },
+  {
+   "id": "tface3bea7d5",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-13T11:20:42Z",
+   "end": "2026-12-13T11:20:44Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "extra"
+  },
+  {
+   "id": "t4400b1a0167",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-13T11:20:44Z",
+   "end": "2026-12-13T11:20:48Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t450d5e7c7f7",
+   "room": "mia-aide",
+   "agent": "extra",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-13T11:20:44Z",
+   "end": "2026-12-13T11:21:09Z",
+   "result": "ok",
+   "act": "desk"
   }
  ]
 }
