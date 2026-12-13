@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-13T12:06:05Z",
+ "generated_at": "2026-12-13T12:11:05Z",
  "date": "2026-12-13",
  "events": [
   {
@@ -421,6 +421,90 @@
    "end": "2026-12-13T12:03:13Z",
    "result": "ok",
    "act": "report"
+  },
+  {
+   "id": "t823b0e5b6e4",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-13T12:10:36Z",
+   "end": null,
+   "result": "running"
+  },
+  {
+   "id": "t3581dd5df66",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-13T12:10:37Z",
+   "end": "2026-12-13T12:10:45Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "running-coach"
+  },
+  {
+   "id": "t22a5f3b09d7",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-13T12:10:40Z",
+   "end": "2026-12-13T12:10:45Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t5c89532b2d5",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-13T12:10:49Z",
+   "end": "2026-12-13T12:10:53Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "te6fc2d6d85a",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-13T12:10:49Z",
+   "end": "2026-12-13T12:10:49Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "ta42d59a8729",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-13T12:10:55Z",
+   "end": "2026-12-13T12:10:59Z",
+   "result": "ok",
+   "act": "mcp"
   }
  ]
 }
