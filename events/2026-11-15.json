@@ -1,22 +1,8 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-15T02:16:04Z",
+ "generated_at": "2026-12-15T02:21:04Z",
  "date": "2026-11-15",
  "events": [
-  {
-   "id": "t0be5e814407",
-   "room": "mia-aide",
-   "agent": "main",
-   "instance": 1,
-   "depth": 0,
-   "parent": null,
-   "parent_instance": null,
-   "kind": "act",
-   "start": "2026-11-15T02:16:04Z",
-   "end": "2026-11-15T02:16:08Z",
-   "result": "ok",
-   "act": "report"
-  },
   {
    "id": "t0176d179236",
    "room": "mia-aide",
