@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-16T21:36:04Z",
+ "generated_at": "2026-12-17T01:56:05Z",
  "date": "2026-12-17",
  "events": [
   {
@@ -86,6 +86,32 @@
    "end": "2026-12-16T21:32:50Z",
    "result": "ok",
    "act": "desk"
+  },
+  {
+   "id": "s49954193117",
+   "room": "sapling",
+   "agent": "ci-check",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "work",
+   "start": "2026-12-17T01:50:57Z",
+   "end": "2026-12-17T01:51:07Z",
+   "result": "ok"
+  },
+  {
+   "id": "s49954695547",
+   "room": "sapling",
+   "agent": "gen-items",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "work",
+   "start": "2026-12-17T01:54:27Z",
+   "end": "2026-12-17T01:54:37Z",
+   "result": "ok"
   }
  ]
 }
