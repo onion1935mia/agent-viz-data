@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-19T00:56:05Z",
+ "generated_at": "2026-12-19T01:01:05Z",
  "date": "2026-12-19",
  "events": [
   {
@@ -41,6 +41,19 @@
    "kind": "work",
    "start": "2026-12-19T00:52:06Z",
    "end": "2026-12-19T00:52:22Z",
+   "result": "ok"
+  },
+  {
+   "id": "s50421441881",
+   "room": "sapling",
+   "agent": "ci-check",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "work",
+   "start": "2026-12-19T00:54:04Z",
+   "end": "2026-12-19T00:56:22Z",
    "result": "ok"
   }
  ]
