@@ -1,21 +1,8 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-21T02:51:05Z",
+ "generated_at": "2026-12-21T02:56:05Z",
  "date": "2026-11-21",
  "events": [
-  {
-   "id": "s44858103998",
-   "room": "sapling",
-   "agent": "ci-check",
-   "instance": 1,
-   "depth": 0,
-   "parent": null,
-   "parent_instance": null,
-   "kind": "work",
-   "start": "2026-11-21T02:51:15Z",
-   "end": "2026-11-21T02:53:32Z",
-   "result": "ok"
-  },
   {
    "id": "t748e08adee6",
    "room": "mia-aide",
