@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-21T21:31:05Z",
+ "generated_at": "2026-12-21T21:36:05Z",
  "date": "2026-12-22",
  "events": [
   {
@@ -13,8 +13,8 @@
    "parent_instance": 1,
    "kind": "work",
    "start": "2026-12-21T21:31:06Z",
-   "end": null,
-   "result": "running"
+   "end": "2026-12-21T21:33:31Z",
+   "result": "ok"
   },
   {
    "id": "tcd8205158db",
@@ -30,6 +30,90 @@
    "result": "ok",
    "act": "talk",
    "with": "schedule-agent"
+  },
+  {
+   "id": "t3828911e475",
+   "room": "mia-aide",
+   "agent": "schedule-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-21T21:31:09Z",
+   "end": "2026-12-21T21:31:23Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t4bfefa3a6bc",
+   "room": "mia-aide",
+   "agent": "schedule-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-21T21:31:27Z",
+   "end": "2026-12-21T21:31:35Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "t28a1484ca1b",
+   "room": "mia-aide",
+   "agent": "schedule-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-21T21:32:32Z",
+   "end": "2026-12-21T21:32:43Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t5f533c0d231",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-21T21:33:20Z",
+   "end": "2026-12-21T21:33:24Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "tf9379020be4",
+   "room": "mia-aide",
+   "agent": "extra",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-21T21:33:29Z",
+   "end": "2026-12-21T21:33:30Z",
+   "result": "ok"
+  },
+  {
+   "id": "td91df2a2d43",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-21T21:33:30Z",
+   "end": "2026-12-21T21:33:38Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "extra"
   }
  ]
 }
