@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-21T11:11:05Z",
+ "generated_at": "2026-12-21T11:16:05Z",
  "date": "2026-12-21",
  "events": [
   {
@@ -192,8 +192,8 @@
    "parent_instance": 1,
    "kind": "work",
    "start": "2026-12-21T11:10:41Z",
-   "end": null,
-   "result": "running"
+   "end": "2026-12-21T11:11:04Z",
+   "result": "ok"
   },
   {
    "id": "t2fd69897f89",
@@ -265,6 +265,20 @@
    "end": "2026-12-21T11:11:02Z",
    "result": "ok",
    "act": "mcp"
+  },
+  {
+   "id": "t5f3d4ff1c9b",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-21T11:11:11Z",
+   "end": "2026-12-21T11:11:15Z",
+   "result": "ok",
+   "act": "desk"
   }
  ]
 }
