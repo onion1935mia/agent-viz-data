@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-24T02:01:05Z",
+ "generated_at": "2026-12-24T11:11:05Z",
  "date": "2026-12-24",
  "events": [
   {
@@ -139,6 +139,129 @@
    "start": "2026-12-24T01:56:52Z",
    "end": "2026-12-24T01:59:05Z",
    "result": "ok"
+  },
+  {
+   "id": "t1775e3d20c6",
+   "room": "sapling",
+   "agent": "collect",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-24T11:10:06Z",
+   "end": "2026-12-24T11:10:18Z",
+   "result": "ok"
+  },
+  {
+   "id": "t1fe7bee13a1",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "deliver",
+   "start": "2026-12-24T11:10:06Z",
+   "end": "2026-12-24T11:10:06Z",
+   "result": "ok",
+   "to_room": "sapling"
+  },
+  {
+   "id": "tae8d75a4f5d",
+   "room": "sapling",
+   "agent": "gen-items",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-24T11:10:18Z",
+   "end": "2026-12-24T11:10:19Z",
+   "result": "ok"
+  },
+  {
+   "id": "t099d9cde646",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-24T11:10:20Z",
+   "end": "2026-12-24T11:10:24Z",
+   "result": "ok",
+   "act": "report"
+  },
+  {
+   "id": "t3ae8b04162f",
+   "room": "sapling",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "wait_human",
+   "start": "2026-12-24T11:10:20Z",
+   "end": null,
+   "result": "running"
+  },
+  {
+   "id": "t54ecc0ca709",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-24T11:10:41Z",
+   "end": "2026-12-24T11:10:49Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "running-coach"
+  },
+  {
+   "id": "tcfd1f745abc",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-24T11:10:41Z",
+   "end": null,
+   "result": "running"
+  },
+  {
+   "id": "t034da983aa2",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-24T11:10:47Z",
+   "end": "2026-12-24T11:10:51Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t9b889dfc24e",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-24T11:10:55Z",
+   "end": "2026-12-24T11:11:07Z",
+   "result": "ok",
+   "act": "mcp"
   }
  ]
 }
