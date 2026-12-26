@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-26T01:16:05Z",
+ "generated_at": "2026-12-26T01:21:05Z",
  "date": "2026-12-26",
  "events": [
   {
@@ -48,6 +48,22 @@
    "act": "report"
   },
   {
+   "id": "t57a3fa2e168",
+   "room": "mia-aide",
+   "agent": "work-agent",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-26T01:14:04Z",
+   "end": "2026-12-26T01:18:01Z",
+   "result": "fail",
+   "act": "chat",
+   "channel": "chat",
+   "outcome": "answer"
+  },
+  {
    "id": "td4100a3f62f",
    "room": "mia-aide",
    "agent": "main",
@@ -74,6 +90,78 @@
    "end": "2026-12-26T01:15:14Z",
    "result": "ok",
    "act": "report"
+  },
+  {
+   "id": "t166f2266568",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-26T01:17:37Z",
+   "end": "2026-12-26T01:17:41Z",
+   "result": "ok",
+   "act": "record"
+  },
+  {
+   "id": "t7856082d619",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-26T01:17:46Z",
+   "end": "2026-12-26T01:17:50Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "t08521f3a594",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-26T01:18:01Z",
+   "end": "2026-12-26T01:19:25Z",
+   "result": "ok",
+   "act": "report"
+  },
+  {
+   "id": "tf81092b2706",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-26T01:18:02Z",
+   "end": "2026-12-26T01:19:21Z",
+   "result": "fail",
+   "act": "chat",
+   "channel": "chat",
+   "outcome": "answer"
+  },
+  {
+   "id": "ta70bd1cc867",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-26T01:18:26Z",
+   "end": "2026-12-26T01:19:17Z",
+   "result": "ok",
+   "act": "mcp"
   }
  ]
 }
