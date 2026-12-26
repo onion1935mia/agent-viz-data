@@ -1,50 +1,8 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-26T21:31:05Z",
+ "generated_at": "2026-12-26T21:36:05Z",
  "date": "2026-11-27",
  "events": [
-  {
-   "id": "t2a864994ba9",
-   "room": "mia-aide",
-   "agent": "schedule-agent",
-   "instance": 1,
-   "depth": 1,
-   "parent": "main",
-   "parent_instance": 1,
-   "kind": "act",
-   "start": "2026-11-26T21:31:08Z",
-   "end": "2026-11-26T21:31:13Z",
-   "result": "ok",
-   "act": "desk"
-  },
-  {
-   "id": "t7aef406598c",
-   "room": "mia-aide",
-   "agent": "schedule-agent",
-   "instance": 1,
-   "depth": 1,
-   "parent": "main",
-   "parent_instance": 1,
-   "kind": "act",
-   "start": "2026-11-26T21:31:18Z",
-   "end": "2026-11-26T21:31:27Z",
-   "result": "ok",
-   "act": "mcp"
-  },
-  {
-   "id": "t49c21144ca4",
-   "room": "mia-aide",
-   "agent": "schedule-agent",
-   "instance": 1,
-   "depth": 1,
-   "parent": "main",
-   "parent_instance": 1,
-   "kind": "act",
-   "start": "2026-11-26T21:31:49Z",
-   "end": "2026-11-26T21:32:01Z",
-   "result": "ok",
-   "act": "desk"
-  },
   {
    "id": "s45935649829",
    "room": "sapling",
