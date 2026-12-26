@@ -1,0 +1,21 @@
+{
+ "schema_version": "0.3",
+ "generated_at": "2026-12-26T00:01:05Z",
+ "date": "2026-12-26",
+ "events": [
+  {
+   "id": "td77ffe7588f",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-26T00:00:19Z",
+   "end": "2026-12-26T00:00:23Z",
+   "result": "ok",
+   "act": "report"
+  }
+ ]
+}
