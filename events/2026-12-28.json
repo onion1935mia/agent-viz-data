@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-27T21:11:05Z",
+ "generated_at": "2026-12-27T21:16:05Z",
  "date": "2026-12-28",
  "events": [
   {
@@ -30,6 +30,90 @@
    "end": "2026-12-27T21:06:27Z",
    "result": "ok",
    "act": "report"
+  },
+  {
+   "id": "tf57a91e9d7b",
+   "room": "mia-aide",
+   "agent": "work-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "work",
+   "start": "2026-12-27T21:11:13Z",
+   "end": "2026-12-27T21:12:18Z",
+   "result": "ok"
+  },
+  {
+   "id": "ta1f38904add",
+   "room": "mia-aide",
+   "agent": "main",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2026-12-27T21:11:14Z",
+   "end": "2026-12-27T21:11:22Z",
+   "result": "ok",
+   "act": "talk",
+   "with": "work-agent"
+  },
+  {
+   "id": "tac3e7004430",
+   "room": "mia-aide",
+   "agent": "work-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-27T21:11:18Z",
+   "end": "2026-12-27T21:11:23Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "t0d5a6eda583",
+   "room": "mia-aide",
+   "agent": "work-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-27T21:11:31Z",
+   "end": "2026-12-27T21:11:32Z",
+   "result": "ok",
+   "act": "mcp"
+  },
+  {
+   "id": "tb864aa0f56a",
+   "room": "mia-aide",
+   "agent": "work-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-27T21:11:32Z",
+   "end": "2026-12-27T21:11:36Z",
+   "result": "ok",
+   "act": "desk"
+  },
+  {
+   "id": "tf2882860e4f",
+   "room": "mia-aide",
+   "agent": "work-agent",
+   "instance": 1,
+   "depth": 1,
+   "parent": "main",
+   "parent_instance": 1,
+   "kind": "act",
+   "start": "2026-12-27T21:11:38Z",
+   "end": "2026-12-27T21:11:53Z",
+   "result": "ok",
+   "act": "mcp"
   }
  ]
 }
