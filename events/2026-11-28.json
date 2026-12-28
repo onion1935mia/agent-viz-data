@@ -1,34 +1,8 @@
 {
  "schema_version": "0.3",
- "generated_at": "2026-12-28T07:56:05Z",
+ "generated_at": "2026-12-28T08:41:05Z",
  "date": "2026-11-28",
  "events": [
-  {
-   "id": "t715a09316fc",
-   "room": "sapling",
-   "agent": "extra",
-   "instance": 1,
-   "depth": 1,
-   "parent": "main",
-   "parent_instance": 1,
-   "kind": "work",
-   "start": "2026-11-28T08:39:14Z",
-   "end": "2026-11-28T08:40:12Z",
-   "result": "ok"
-  },
-  {
-   "id": "t596a01c1204",
-   "room": "sapling",
-   "agent": "extra",
-   "instance": 1,
-   "depth": 1,
-   "parent": "main",
-   "parent_instance": 1,
-   "kind": "work",
-   "start": "2026-11-28T08:40:31Z",
-   "end": "2026-11-28T08:40:57Z",
-   "result": "ok"
-  },
   {
    "id": "t9a8dad6c68b",
    "room": "sapling",
