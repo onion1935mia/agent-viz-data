@@ -1,6 +1,6 @@
 {
  "schema_version": "1",
- "generated_at": "2026-12-30T15:01:04Z",
+ "generated_at": "2026-12-30T15:16:04Z",
  "plants": [
   {
    "id": "p01",
@@ -588,13 +588,13 @@
    "id": "p12",
    "name": "등대",
    "cadence": "always",
-   "last_seen": "2026-12-30T15:00:31Z"
+   "last_seen": "2026-12-30T15:15:51Z"
   },
   {
    "id": "p13",
    "name": "반딧불",
    "cadence": "always",
-   "last_seen": "2026-12-30T15:01:04Z"
+   "last_seen": "2026-12-30T15:16:04Z"
   },
   {
    "id": "p14",
