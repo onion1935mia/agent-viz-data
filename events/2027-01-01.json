@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2027-01-01T11:11:04Z",
+ "generated_at": "2027-01-01T11:16:04Z",
  "date": "2027-01-01",
  "events": [
   {
@@ -378,8 +378,8 @@
    "parent_instance": 1,
    "kind": "work",
    "start": "2027-01-01T11:10:30Z",
-   "end": null,
-   "result": "running"
+   "end": "2027-01-01T11:11:09Z",
+   "result": "ok"
   },
   {
    "id": "t2c255c5c6ba",
