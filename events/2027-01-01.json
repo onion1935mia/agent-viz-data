@@ -1,6 +1,6 @@
 {
  "schema_version": "0.3",
- "generated_at": "2027-01-01T12:16:04Z",
+ "generated_at": "2027-01-01T12:21:04Z",
  "date": "2027-01-01",
  "events": [
   {
@@ -1154,7 +1154,7 @@
    "parent_instance": null,
    "kind": "act",
    "start": "2027-01-01T12:14:41Z",
-   "end": "2027-01-01T12:15:42Z",
+   "end": "2027-01-01T12:17:01Z",
    "result": "ok",
    "act": "report"
   },
@@ -1187,6 +1187,22 @@
    "act": "mcp"
   },
   {
+   "id": "t8404059190d",
+   "room": "mia-aide",
+   "agent": "running-coach",
+   "instance": 1,
+   "depth": 0,
+   "parent": null,
+   "parent_instance": null,
+   "kind": "act",
+   "start": "2027-01-01T12:15:39Z",
+   "end": "2027-01-01T12:16:57Z",
+   "result": "fail",
+   "act": "chat",
+   "channel": "chat",
+   "outcome": "answer"
+  },
+  {
    "id": "t07717e0daff",
    "room": "mia-aide",
    "agent": "main",
@@ -1196,7 +1212,7 @@
    "parent_instance": null,
    "kind": "act",
    "start": "2027-01-01T12:16:03Z",
-   "end": "2027-01-01T12:16:07Z",
+   "end": "2027-01-01T12:16:53Z",
    "result": "ok",
    "act": "mcp"
   }
